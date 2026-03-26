@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: card-transactions
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  pulsar:
+    client:
+      service-url: pulsar://localhost:6650
+
+app:
+  pulsar:
+    publisher:
+      core-pool-size: 2
+      max-pool-size: 4
+      queue-capacity: 100
+    dead-letter:
+      max-redeliver-count: 3
